@@ -38,3 +38,19 @@ You can use this trigger feature for making various automatic camera system like
  | BCM | wPi |   Name  | Mode | V | Physical | V | Mode | Name    | wPi | BCM |
  +-----+-----+---------+------+---+---Pi B+--+---+------+---------+-----+-----+
 ```
+
+Note:  
+GPIO PIN numbering systems of Raspberry Pi is confusing. In above feature, there are 4 system as ***Physical***, ***Name***, ***wPi***, ***BCM***. In the shell script, GPIO is referred by ***BCM*** pin number system.
+
+The GPIO Pin which hdc.sh watch can be changed by overwrite the value of ***gpio*** in the ***line #7 on the hdc.sh***. 
+
+```bash:hdc.sh
+#!/bin/sh
+
+#path
+SCRIPT_DIR=$(cd $(dirname $0); pwd)
+
+#Const
+gpio=18       # use GPIO18
+dulation=1    # poling interval (sec)
+``` 
