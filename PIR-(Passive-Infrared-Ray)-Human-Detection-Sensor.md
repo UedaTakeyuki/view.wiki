@@ -58,6 +58,7 @@ Please refer following pictures:
 
 ![connection with RPi](https://1.bp.blogspot.com/-Qc8yKYxwndQ/W6Gyw14D4oI/AAAAAAAAA6U/KS46rrP2lbUGf-oooKyKVCEnSMUDUNagACLcBGAs/s320/2018-09-18%2B15.34.59.jpg)
 
+
 In case, you can adjust sensitivity and duration by ***rotary switch*** as follows:
 
 ![rotary switch](https://2.bp.blogspot.com/-qMt49l01HnQ/W6Gu0jyFFkI/AAAAAAAAA6A/f3mHgf1evBgkTR4Oiv4J2kPN_gRYVJYSACEwYBhgL/s320/2018-09-18%2B15.29.43%2B%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%2592%25E3%2582%259A%25E3%2583%25BC.jpg)
