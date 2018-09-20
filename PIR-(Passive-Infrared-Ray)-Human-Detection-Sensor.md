@@ -62,3 +62,10 @@ Please refer following pictures:
 In case, you can adjust sensitivity and duration by ***rotary switch*** as follows:
 
 ![rotary switch](https://2.bp.blogspot.com/-qMt49l01HnQ/W6Gu0jyFFkI/AAAAAAAAA6A/f3mHgf1evBgkTR4Oiv4J2kPN_gRYVJYSACEwYBhgL/s320/2018-09-18%2B15.29.43%2B%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%2592%25E3%2582%259A%25E3%2583%25BC.jpg)
+
+# References
+- Low cost PIR sensor [HC-SR501](https://www.ebay.com/sch/i.html?_odkw=web+camera&_udlo=10&_udhi=300&_osacat=0&_from=R40&_trksid=m570.l1313&_nkw=hc-sr501&_sacat=0) on eBay
+- [Low cost WebCam](https://www.ebay.com/sch/i.html?_from=R40&_nkw=web%20camera&_sacat=0&LH_TitleDesc=0&_udlo=10&_udhi=300&rt=nc) on eBay
+- [Female to Female Jumper Cable](https://www.ebay.com/itm/40PCS-Dupont-Wire-Ribbon-Jumper-Cables-10cm-Female-To-Female-1P-1P-For-Arduino/263111413104?hash=item3d42a98d70:g:2XMAAOSwxXBZetO8) on eBay
+
+- [my Original Blog by Japanese](https://qiita.com/UedaTakeyuki/items/dd4365cefdb7293f79f6) written at 22th, Apr, 2015.
